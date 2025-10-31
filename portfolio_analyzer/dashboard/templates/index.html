@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Analyzer</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        h1 { color: #333; }
+        form { margin-top: 2em; }
+        input[type="text"], input[type="password"] { padding: 8px; margin-bottom: 10px; width: 200px; }
+        input[type="submit"] { background-color: #4CAF50; color: white; padding: 10px 20px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Portfolio Analyzer</h1>
+    <p>Enter your screener.in credentials to analyze your portfolio.</p>
+    <form action="/analyze" method="post">
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username"><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"><br><br>
+        <input type="submit" value="Analyze Portfolio">
+    </form>
+</body>
+</html>
